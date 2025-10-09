@@ -4,7 +4,10 @@ target_platforms = [
     "android",
     "ios",
 ]
-ios = ["aarch64-apple-ios"]
+ios = [
+    "aarch64-apple-ios",
+    "aarch64-apple-ios-sim",
+]
 android = ["aarch64-linux-android"]
 auto_update = false
 
